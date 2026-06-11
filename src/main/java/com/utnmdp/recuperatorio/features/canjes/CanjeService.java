@@ -91,7 +91,7 @@ public class CanjeService {
 
     private CanjeEntity realizarCanje(CanjeEntity canje, SocioEntity socio, PremioEntity premio) {
         socio.setPuntosAcumulados(socio.getPuntosAcumulados() - canje.getPuntosUtilizados());
-        //socio.descontarPuntos(canje.getPuntosUtilizados());
+//        socio.descontarPuntos(canje.getPuntosUtilizados());
 
         premio.setStock(premio.getStock() - 1);
         //premio.disminuirStock();
